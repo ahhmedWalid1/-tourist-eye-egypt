@@ -1,0 +1,13 @@
+.app-root-rtl {
+  direction: rtl;
+}
+
+.app-root-ltr {
+  direction: ltr;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+
